@@ -44,4 +44,4 @@ Users can filter the entire dashboard by:
 
 ---
 
-Dashboard Preview: https://github.com/Cloudini-X/swynex-agriculture-powerbi-dashboard/blob/main/India-agriculture-powerbi.png
+Dashboard Preview: ![India Agriculture Analytics Dashboard](India-agriculture-powerbi.png)
